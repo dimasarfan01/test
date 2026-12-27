@@ -1,6 +1,6 @@
 # Privacy Policy for Shura POS
 
-**Effective Date: December 26, 2026**
+**Effective Date: December 27, 2026**
 
 [Baca dalam Bahasa Indonesia](#kebijakan-privasi-shura-pos)
 
@@ -21,25 +21,28 @@ This Privacy Policy explains how the Android app **Shura POS** handles data. On 
 
 The App saves what you enter:
 
-- the name and address of your shop, your settings, and the picture of your QR code
+- the name and address of your shop, your settings, your logo, and the picture of your QR code
 - products, with their prices, stock and photos
 - sales, with the names of customers and cashiers, notes, and how they were paid
 - customers you save as members, with their names, phone numbers and points
 - users, such as cashiers, with their names and PINs
 - vouchers, and the cash in the drawer, with notes and the name of the user who entered it
 
-The App also saves the date when it was first opened, because the first year is free.
+Versions before 2.1 also save the date when the App was first opened.
 
 All of this is saved in the App's own storage on your phone. Android keeps that storage closed to other apps. The App does not send this data to me or to anyone else. Please use a screen lock, because it protects your data if you lose your phone.
 
 ---
 
-## 3. When a Copy Leaves Your Phone
+## 3. When a Copy Leaves the App
 
-This happens in two ways:
+This happens in three ways:
 
-- **You share it.** Receipts, reports and backup files go only to the app or the place that you choose. Reports can contain the names of customers, cashiers and members, and the phone numbers of members. A backup file contains all your products, sales, members and users, including phone numbers and PINs. These files have no password, so please keep them in a safe place.
+- **You share it.** Receipts, reports and backup files go only to the app or the place that you choose. Reports can contain the names of customers, cashiers and members, and the phone numbers of members.
+- **You switch on the daily copy.** The App then saves a backup file every day in a folder that you choose. It keeps the last seven and deletes the older ones it made. Other apps that can open this folder can read these files too. They stay there when you uninstall the App.
 - **Android copies it.** If Google's backup is switched on in the settings of your phone, Android may save a copy of the App's data in your Google account. Android may also copy the data when you move to a new phone. I cannot see these copies. Google explains [how to manage the backup or switch it off](https://support.google.com/android/answer/2819582).
+
+A backup file contains everything you entered in the App: products with their photos, sales, members and users, including phone numbers and PINs, and your settings with your logo and the picture of your QR code. Reports and backup files have no password, so please keep them in a safe place.
 
 ---
 
@@ -54,7 +57,7 @@ This happens in two ways:
 ## 5. Permissions
 
 - **Camera:** to read barcodes. The App asks for it when you use the scanner.
-- **Photos and files:** the App only gets the photo or the backup file that you pick.
+- **Photos and files:** the App only gets the pictures and the backup file that you pick, and the folder that you choose for the daily copies.
 - **Internet:** only for the Google services in section 4.
 
 ---
@@ -66,7 +69,7 @@ I do not have the data of your shop, so you decide how long it is kept.
 - **In the App** you can delete members, products, users and vouchers. A deleted member is removed from the App together with the phone number. Deleted products and users are only hidden, because your past sales still belong to them.
 - **Past sales** can be cancelled, but not deleted one by one. They keep the names of cashiers and the customer names that you typed in.
 - **To delete everything on your phone,** clear the storage of the App in the settings of your phone, or uninstall the App.
-- **Files that you shared,** and copies that Android made, have to be deleted in the place where they are.
+- **Files that you shared,** the daily copies in your folder, and copies that Android made, have to be deleted in the place where they are.
 
 If a shop that uses the App has saved your name or phone number, please ask that shop about it. I do not have this data.
 
@@ -86,7 +89,7 @@ If you have questions about this Privacy Policy, please write to me at dimasarfa
 
 # Kebijakan Privasi Shura POS
 
-**Berlaku sejak: 26 Desember 2026**
+**Berlaku sejak: 27 Desember 2026**
 
 [Read this in English](#privacy-policy-for-shura-pos)
 
@@ -107,25 +110,28 @@ Kebijakan Privasi ini menjelaskan bagaimana aplikasi Android **Shura POS** menan
 
 Aplikasi menyimpan apa yang Anda isi:
 
-- nama dan alamat toko Anda, pengaturan, dan gambar kode QR Anda
+- nama dan alamat toko Anda, pengaturan, logo, dan gambar kode QR Anda
 - produk, beserta harga, stok, dan fotonya
 - penjualan, beserta nama pelanggan dan kasir, catatan, dan cara pembayarannya
 - pelanggan yang Anda simpan sebagai member, beserta nama, nomor telepon, dan poinnya
 - pengguna, misalnya kasir, beserta nama dan PIN-nya
 - voucher, dan uang di laci, beserta catatan dan nama pengguna yang mengisinya
 
-Aplikasi juga menyimpan tanggal saat pertama kali dibuka, karena tahun pertama gratis.
+Versi sebelum 2.1 juga menyimpan tanggal saat Aplikasi pertama kali dibuka.
 
 Semua ini tersimpan di penyimpanan milik Aplikasi di ponsel Anda. Android menutup penyimpanan itu bagi aplikasi lain. Aplikasi tidak mengirim data ini kepada saya atau siapa pun. Gunakanlah kunci layar, karena kunci layar melindungi data Anda jika ponsel hilang.
 
 ---
 
-## 3. Kapan Salinan Data Keluar dari Ponsel Anda
+## 3. Kapan Salinan Data Keluar dari Aplikasi
 
-Ini terjadi dengan dua cara:
+Ini terjadi dengan tiga cara:
 
-- **Anda membagikannya.** Struk, laporan, dan file cadangan hanya dikirim ke aplikasi atau tempat yang Anda pilih. Laporan bisa memuat nama pelanggan, kasir, dan member, serta nomor telepon member. File cadangan memuat semua produk, penjualan, member, dan pengguna Anda, termasuk nomor telepon dan PIN. File-file ini tidak dilindungi kata sandi, jadi simpanlah di tempat yang aman.
+- **Anda membagikannya.** Struk, laporan, dan file cadangan hanya dikirim ke aplikasi atau tempat yang Anda pilih. Laporan bisa memuat nama pelanggan, kasir, dan member, serta nomor telepon member.
+- **Anda menyalakan salinan harian.** Aplikasi lalu menyimpan file cadangan setiap hari di folder yang Anda pilih. Tujuh salinan terakhir tetap ada, dan salinan lebih lama yang dibuat Aplikasi dihapus. Aplikasi lain yang bisa membuka folder itu juga bisa membaca file-file ini. File-file ini tetap ada saat Anda mencopot pemasangan Aplikasi.
 - **Android menyalinnya.** Jika pencadangan Google aktif di pengaturan ponsel Anda, Android dapat menyimpan salinan data Aplikasi di akun Google Anda. Android juga dapat menyalin data itu saat Anda pindah ke ponsel baru. Saya tidak bisa melihat salinan-salinan ini. Google menjelaskan [cara mengelola atau menonaktifkan pencadangan](https://support.google.com/android/answer/2819582?hl=id).
+
+File cadangan memuat semua yang Anda isi di Aplikasi: produk beserta fotonya, penjualan, member, dan pengguna, termasuk nomor telepon dan PIN, serta pengaturan beserta logo dan gambar kode QR Anda. Laporan dan file cadangan tidak dilindungi kata sandi, jadi simpanlah di tempat yang aman.
 
 ---
 
@@ -140,7 +146,7 @@ Ini terjadi dengan dua cara:
 ## 5. Izin
 
 - **Kamera:** untuk membaca barcode. Aplikasi memintanya saat Anda memakai pemindai.
-- **Foto dan file:** Aplikasi hanya mendapat foto atau file cadangan yang Anda pilih.
+- **Foto dan file:** Aplikasi hanya mendapat gambar dan file cadangan yang Anda pilih, serta folder yang Anda pilih untuk salinan harian.
 - **Internet:** hanya untuk layanan Google di bagian 4.
 
 ---
@@ -152,7 +158,7 @@ Data toko Anda tidak ada pada saya, jadi Anda yang menentukan berapa lama data i
 - **Di Aplikasi** Anda bisa menghapus member, produk, pengguna, dan voucher. Member yang dihapus hilang dari Aplikasi beserta nomor teleponnya. Produk dan pengguna yang dihapus hanya disembunyikan, karena masih terkait dengan penjualan lama Anda.
 - **Penjualan lama** bisa dibatalkan, tetapi tidak bisa dihapus satu per satu. Nama kasir dan nama pelanggan yang Anda ketik tetap ada di dalamnya.
 - **Untuk menghapus semuanya dari ponsel Anda,** hapus penyimpanan Aplikasi di pengaturan ponsel, atau copot pemasangan Aplikasi.
-- **File yang sudah Anda bagikan,** dan salinan yang dibuat Android, harus dihapus di tempatnya masing-masing.
+- **File yang sudah Anda bagikan,** salinan harian di folder Anda, dan salinan yang dibuat Android, harus dihapus di tempatnya masing-masing.
 
 Jika toko yang memakai Aplikasi ini menyimpan nama atau nomor telepon Anda, silakan tanyakan kepada toko itu. Data itu tidak ada pada saya.
 
